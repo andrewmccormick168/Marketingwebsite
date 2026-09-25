@@ -32,12 +32,12 @@ export default function Navbar() {
   return (
     <header
       className={cn(
-        "sticky top-0 z-50 w-full border-b transition-colors",
-        scrolled ? "border-border bg-background/85 backdrop-blur-md" : "border-transparent bg-background"
+        "site-header sticky top-0 z-50 w-full border-b transition-colors",
+        scrolled ? "border-border bg-background/95 backdrop-blur-md" : "border-transparent bg-background"
       )}
     >
       <nav className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-        <Logo className="h-[60px] w-[300px]" />
+        <Logo className="h-[48px] w-[220px]" />
 
         <div className="hidden items-center gap-1 md:flex">
           {links.map((l) => (

@@ -1,79 +1,31 @@
-import React from "react";
-import { FadeIn, CTAButtons, BrowserFrame } from "@/components/site/ui";
+import React from 'react';
+import { Link } from 'react-router-dom';
+import { ArrowRight, Check } from 'lucide-react';
+import { Button } from '@/components/ui/button';
 
 export default function Hero() {
   return (
-    <section className="relative overflow-hidden">
-      <div className="pointer-events-none absolute inset-0 bg-dots opacity-60 mask-fade-b" />
-      <div className="pointer-events-none absolute -top-24 left-1/2 h-72 w-[42rem] -translate-x-1/2 rounded-full bg-primary/10 blur-3xl" />
-
-      <div className="relative mx-auto max-w-7xl px-4 pb-20 pt-16 sm:px-6 sm:pt-24 lg:px-8">
-        <div className="mx-auto max-w-4xl text-center">
-          <FadeIn>
-            <span className="inline-flex items-center gap-2 rounded-full border border-border bg-background px-3 py-1 text-xs font-semibold text-muted-foreground shadow-sm">
-              <span className="h-1.5 w-1.5 rounded-full bg-primary" />
-              Field Service Management Software · UK
-            </span>
-          </FadeIn>
-
-          <FadeIn delay={0.05}>
-            <h1 className="mt-6 font-heading text-4xl font-extrabold leading-[1.05] tracking-tight text-balance sm:text-5xl lg:text-6xl">
-              Run your entire field operation.
-              <span className="text-primary"> From one platform.</span>
-            </h1>
-          </FadeIn>
-
-          <FadeIn delay={0.1}>
-            <p className="mx-auto mt-6 max-w-3xl text-lg text-muted-foreground text-balance">
-              Manage jobs, engineers, customers and commercial activity in real time —
-              from the first callout and scheduled visit through to defects,
-              quotations, reports and invoicing.
-            </p>
-          </FadeIn>
-
-          <FadeIn delay={0.15}>
-            <CTAButtons className="mt-8 justify-center" size="lg" />
-          </FadeIn>
+    <section className="site-home-hero overflow-hidden">
+      <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 py-16 sm:px-6 lg:grid-cols-[44%_56%] lg:gap-8 lg:px-8 lg:py-24">
+        <div>
+          <p className="site-kicker">Built for service contractors</p>
+          <h1 className="mt-5 font-heading text-4xl font-extrabold leading-[1.07] tracking-tight sm:text-5xl lg:text-[4rem]">
+            From first callout to <span className="site-highlight">final invoice.</span> One system.
+          </h1>
+          <p className="mt-6 max-w-xl text-lg leading-relaxed text-slate-200">
+            Run jobs, engineers, maintenance, defects, quotes and customer updates together. Your office knows what’s happening. Your engineers have what they need. Nothing gets lost between them.
+          </p>
+          <div className="mt-8 flex flex-wrap gap-3">
+            <Button asChild size="lg"><Link to="/book-a-demo">See DigiTise360 in action <ArrowRight className="ml-2 h-4 w-4" /></Link></Button>
+            <Button asChild size="lg" variant="outline" className="border-slate-400 bg-transparent text-white hover:bg-white/10 hover:text-white"><Link to="/start-free-trial">Start Free Trial</Link></Button>
+          </div>
+          <p className="mt-6 text-sm text-slate-300"><Check className="mr-1 inline h-4 w-4 text-teal-300" /> £29.99 per user/month after your trial · No card required to request a trial</p>
         </div>
-
-        <FadeIn delay={0.2} y={28}>
-          <div className="relative mx-auto mt-16 max-w-[88rem]">
-            <BrowserFrame url="app.digitise360.co.uk/dashboard">
-              <img
-                src="/assets/dashboard.jpg"
-                alt="DigiTise360 operations dashboard"
-                className="block w-full object-cover"
-              />
-            </BrowserFrame>
-
-            <div className="absolute -bottom-16 right-6 hidden w-[250px] overflow-hidden rounded-[2.25rem] border-[7px] border-slate-950 bg-slate-950 shadow-2xl xl:block">
-              <img
-                src="/assets/mobile-app.jpg"
-                alt="DigiTise360 engineer mobile app"
-                className="block w-full rounded-[1.6rem]"
-              />
-            </div>
-          </div>
-        </FadeIn>
-
-        <FadeIn delay={0.25}>
-          <div className="mx-auto mt-20 grid max-w-4xl grid-cols-2 gap-3 text-center sm:grid-cols-4">
-            {[
-              ["Office", "Live operations"],
-              ["Field", "Engineer mobile"],
-              ["Commercial", "Quote to invoice"],
-              ["Customers", "Self-service portal"],
-            ].map(([title, text]) => (
-              <div
-                key={title}
-                className="rounded-xl border border-border bg-background/90 px-4 py-4 shadow-sm backdrop-blur"
-              >
-                <p className="text-sm font-bold">{title}</p>
-                <p className="mt-1 text-xs text-muted-foreground">{text}</p>
-              </div>
-            ))}
-          </div>
-        </FadeIn>
+        <div className="relative pb-10 lg:pl-5">
+          <img src="/assets/dashboard.jpg" alt="DigiTise360 office dashboard" className="w-full rounded-xl border-[6px] border-slate-100 shadow-2xl" />
+          <img src="/assets/mobile-app.jpg" alt="DigiTise360 engineer mobile app" className="absolute -bottom-4 right-0 hidden w-[28%] rounded-2xl border-[5px] border-white shadow-2xl sm:block" />
+          <div className="absolute bottom-10 left-0 hidden rounded-lg bg-white px-4 py-3 text-sm font-bold text-slate-900 shadow-xl sm:block">The office and the field, connected.</div>
+        </div>
       </div>
     </section>
   );

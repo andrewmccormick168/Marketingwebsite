@@ -36,7 +36,7 @@ export function CTAButtons({ className, size = "default", bookLabel = "Book a De
   return (
     <div className={cn("flex flex-col gap-3 sm:flex-row", className)}>
       <Button asChild size={size} className="bg-primary text-primary-foreground hover:bg-primary/90 shadow-sm">
-        <Link to="/contact">{trialLabel}</Link>
+        <Link to="/start-free-trial">{trialLabel}</Link>
       </Button>
       <Button asChild size={size} variant="outline" className="border-border bg-background hover:bg-accent hover:text-accent-foreground">
         <Link to="/book-a-demo">{bookLabel}</Link>

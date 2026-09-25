@@ -5,7 +5,7 @@ import Footer from "@/components/site/Footer";
 
 export default function Layout() {
   return (
-    <div className="flex min-h-screen flex-col">
+    <div className="site-shell flex min-h-screen flex-col">
       <Navbar />
       <main className="flex-1">
         <Outlet />

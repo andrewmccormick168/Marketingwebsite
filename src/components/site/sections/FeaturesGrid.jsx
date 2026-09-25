@@ -44,7 +44,7 @@ const groups = [
       {
         icon: Repeat,
         name: "Planned Preventative Maintenance",
-        desc: "Schedule recurring maintenance, manage due dates and keep future service obligations visible.",
+        desc: "Use the full routine maintenance tracker for schedules, due dates, service history and reminders.",
       },
       {
         icon: AlertTriangle,
@@ -59,7 +59,7 @@ const groups = [
       {
         icon: BadgeCheck,
         name: "Certificates",
-        desc: "Manage service certificates and compliance documents from the same customer and site record.",
+        desc: "Engineers complete certificates on site; keep the finished documents with the job and site.",
       },
     ],
   },
@@ -70,7 +70,7 @@ const groups = [
       {
         icon: FileSignature,
         name: "Quotes & Digital Acceptance",
-        desc: "Create professional quotes, email them to customers and allow online accept or decline.",
+        desc: "Email quotes to clients at the click of a button with electronic acceptance from the emailed quote.",
       },
       {
         icon: Receipt,
@@ -95,7 +95,7 @@ const groups = [
       {
         icon: FolderKanban,
         name: "Projects & Installations",
-        desc: "Manage labour, materials, planned costs, actual costs and project profitability.",
+        desc: "Track installation labour, materials, planned and actual costs with a clear profit and loss view.",
       },
     ],
   },
@@ -111,7 +111,7 @@ const groups = [
       {
         icon: BriefcaseBusiness,
         name: "CRM",
-        desc: "Manage prospects, customer relationships and commercial opportunities alongside live operations.",
+        desc: "Track leads, opportunities and customer relationships in a full CRM alongside live work.",
       },
       {
         icon: ClipboardCheck,
@@ -121,7 +121,7 @@ const groups = [
       {
         icon: ShieldCheck,
         name: "SLA Management",
-        desc: "Set response targets, monitor performance and keep time-sensitive work visible.",
+        desc: "Configure SLA rules and response targets around your contracts and monitor performance.",
       },
       {
         icon: LayoutDashboard,
@@ -147,7 +147,7 @@ const groups = [
       {
         icon: Truck,
         name: "Vehicle Management",
-        desc: "Manage vehicles, mileage, MOT, insurance and related fleet information.",
+        desc: "Monitor vehicles, service history, MOT dates, insurance, mileage and fleet records.",
       },
       {
         icon: GraduationCap,
@@ -169,6 +169,18 @@ const groups = [
         name: "Automated Notifications",
         desc: "Support maintenance reminders, customer notifications, quote follow-ups and recurring service workflows.",
       },
+    ],
+  },
+  {
+    title: "More ways to run the business",
+    blurb: "Keep the supporting work visible to office teams and engineers.",
+    items: [
+      { icon: ClipboardCheck, name: "Customisable Checklists", desc: "Create your own checklists for work on site and have engineers complete them in the field." },
+      { icon: Receipt, name: "CIS & Reverse VAT", desc: "Support CIS and reverse VAT within your invoicing workflows." },
+      { icon: ShoppingCart, name: "Suppliers & Purchase Orders", desc: "Manage supplier information and raise purchase orders linked to jobs and projects." },
+      { icon: FileText, name: "Document Archive", desc: "Keep relevant documents stored and accessible with operational records." },
+      { icon: Users, name: "Global Announcements", desc: "Send announcements to users of the engineer app across the business." },
+      { icon: LayoutDashboard, name: "Ask DigiTise360 AI", desc: "Ask the system questions about information in DigiTise360 without searching through multiple screens." },
     ],
   },
 ];

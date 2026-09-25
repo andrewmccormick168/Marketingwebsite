@@ -39,13 +39,13 @@ const steps = [
     icon: AlertTriangle,
     number: "05",
     title: "Defects identified",
-    desc: "Record site defects and remedial requirements without losing the link back to the original job and site.",
+    desc: "Track each defect from discovery through quotation and remedial completion, linked to the job and site.",
   },
   {
     icon: FileCheck2,
     number: "06",
     title: "Quote & approve",
-    desc: "Build a professional quotation and let the customer review and accept it digitally.",
+    desc: "Email a quote to the client in one click. They can accept it electronically from the emailed quote.",
   },
   {
     icon: Receipt,

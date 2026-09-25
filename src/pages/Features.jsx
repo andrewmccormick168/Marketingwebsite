@@ -47,7 +47,7 @@ const groups = [
       {
         icon: Repeat,
         name: "Planned Preventative Maintenance",
-        desc: "Manage recurring servicing, upcoming visits and contract obligations with automated scheduling and reminders.",
+        desc: "Use the full routine maintenance tracker for recurring visits, due dates, service history and reminders.",
       },
       {
         icon: AlertTriangle,
@@ -57,7 +57,7 @@ const groups = [
       {
         icon: BadgeCheck,
         name: "Certificates",
-        desc: "Complete, store and issue service and compliance certificates against the relevant customer, site and job.",
+        desc: "Create and complete certificates on site with the engineer, then store them against the customer, site and job.",
       },
     ],
   },
@@ -73,7 +73,7 @@ const groups = [
       {
         icon: BriefcaseBusiness,
         name: "CRM",
-        desc: "Manage prospects, opportunities and customer relationships alongside live operational activity.",
+        desc: "Track leads, opportunities and customer relationships in a full CRM alongside live work.",
       },
       {
         icon: ClipboardCheck,
@@ -83,7 +83,7 @@ const groups = [
       {
         icon: ShieldCheck,
         name: "SLA Management",
-        desc: "Set response targets, monitor time-sensitive work and keep service performance visible.",
+        desc: "Configure SLA rules and response targets around your contracts and monitor performance.",
       },
       {
         icon: LayoutDashboard,
@@ -104,7 +104,7 @@ const groups = [
       {
         icon: FileSignature,
         name: "Quotes & Digital Acceptance",
-        desc: "Create professional quotations, email them directly and let customers accept or decline online without a portal login.",
+        desc: "Email quotes to clients at the click of a button and let them accept electronically from the emailed quote.",
       },
       {
         icon: Receipt,
@@ -140,7 +140,7 @@ const groups = [
       {
         icon: FolderKanban,
         name: "Projects & Installations",
-        desc: "Manage project activity, labour, materials, expected costs, actual costs and profitability.",
+        desc: "Track installation labour, materials, planned and actual costs with a clear profit and loss view.",
       },
       {
         icon: BarChart3,
@@ -150,7 +150,7 @@ const groups = [
       {
         icon: Truck,
         name: "Vehicle Management",
-        desc: "Manage vehicles, MOT dates, insurance, mileage and related fleet information.",
+        desc: "Monitor vehicles, service history, MOT dates, insurance, mileage and fleet records.",
       },
       {
         icon: GraduationCap,
@@ -169,12 +169,24 @@ const groups = [
       },
     ],
   },
+  {
+    title: "More ways to run the business",
+    blurb: "Keep the supporting work visible to office teams and engineers.",
+    items: [
+      { icon: ClipboardCheck, name: "Customisable Checklists", desc: "Create your own checklists for work on site and have engineers complete them in the field." },
+      { icon: Receipt, name: "CIS & Reverse VAT", desc: "Support CIS and reverse VAT within your invoicing workflows." },
+      { icon: ShoppingCart, name: "Suppliers & Purchase Orders", desc: "Manage supplier information and raise purchase orders linked to jobs and projects." },
+      { icon: FileText, name: "Document Archive", desc: "Keep relevant documents stored and accessible with operational records." },
+      { icon: Users, name: "Global Announcements", desc: "Send announcements to users of the engineer app across the business." },
+      { icon: LayoutDashboard, name: "Ask DigiTise360 AI", desc: "Ask the system questions about information in DigiTise360 without searching through multiple screens." },
+    ],
+  },
 ];
 
 export default function Features() {
   return (
     <>
-      <section className="border-b border-border bg-muted/30">
+      <section className="site-page-hero border-b border-border bg-muted/30">
         <div className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
           <FadeIn className="max-w-4xl">
             <SectionLabel>Platform Capabilities</SectionLabel>

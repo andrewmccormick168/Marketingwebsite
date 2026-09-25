@@ -32,6 +32,13 @@ const includes = [
   "Training matrix",
   "Automated customer notifications",
   "Xero integration",
+  "Customisable engineer checklists",
+  "On-site certificate completion",
+  "CIS & reverse VAT workflows",
+  "Installation profit and loss",
+  "Suppliers & document archive",
+  "Global announcements to app users",
+  "AI questions about system information",
 ];
 
 const highlights = [
@@ -44,7 +51,7 @@ const highlights = [
 export default function Pricing() {
   return (
     <>
-      <section className="border-b border-border bg-muted/30">
+      <section className="site-page-hero border-b border-border bg-muted/30">
         <div className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
           <FadeIn className="max-w-4xl">
             <SectionLabel>Pricing</SectionLabel>

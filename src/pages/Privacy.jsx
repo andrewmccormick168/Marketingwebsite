@@ -12,7 +12,7 @@ const Section = ({ title, children }) => (
 export default function Privacy() {
   return (
     <main className="bg-background">
-      <section className="border-b border-border bg-muted/30">
+      <section className="site-page-hero border-b border-border bg-muted/30">
         <div className="mx-auto max-w-4xl px-4 py-16 sm:px-6 lg:px-8">
           <p className="mb-3 text-sm font-semibold uppercase tracking-wide text-primary">
             Privacy & Data Protection

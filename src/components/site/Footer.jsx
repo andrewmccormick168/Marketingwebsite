@@ -1,6 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import { Mail, Phone, MapPin } from "lucide-react";
+import { Mail, MapPin } from "lucide-react";
 import Logo from "@/components/site/Logo";
 
 const columns = [
@@ -27,7 +27,7 @@ const columns = [
 
 export default function Footer() {
   return (
-    <footer className="border-t border-border bg-muted/30">
+    <footer className="site-footer border-t border-border bg-muted/30">
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
         <div className="grid gap-10 lg:grid-cols-4">
           <div className="lg:col-span-2">

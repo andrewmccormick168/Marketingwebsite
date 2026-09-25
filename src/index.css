@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;600;700;800&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -101,3 +101,55 @@
     mask-image: linear-gradient(to bottom, black 60%, transparent 100%);
   }
 }
+/* DigiTise360 marketing design system: used by every public route. */
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 217 54% 10%;
+    --primary: 172 79% 34%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 164 34% 95%;
+    --muted: 170 22% 96%;
+    --muted-foreground: 210 20% 38%;
+    --accent: 161 65% 92%;
+    --accent-foreground: 173 80% 22%;
+    --border: 190 20% 88%;
+    --ring: 172 79% 34%;
+    --radius: 0.8rem;
+    --font-heading: 'Manrope', ui-sans-serif, system-ui, sans-serif;
+    --font-body: 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-display: 'Manrope', ui-sans-serif, system-ui, sans-serif;
+  }
+}
+
+.site-shell { overflow-x: clip; }
+.site-shell h1, .site-shell h2, .site-shell h3 { letter-spacing: -.035em; }
+.site-shell p { line-height: 1.65; }
+.site-header { box-shadow: 0 3px 18px rgb(9 29 46 / .04); }
+.site-header nav { min-height: 4.75rem; }
+.site-header a[aria-current="page"] { color: hsl(var(--primary)); }
+.site-header .bg-primary, .site-shell .bg-primary { background-color: hsl(var(--primary)); }
+.site-home-hero { background: #0d1b31; color: #fff; }
+.site-home-hero h1 { color: #fff; }
+.site-highlight { color: #58dbc6; }
+.site-kicker { color: #48d7bd; font-size: .85rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
+.site-page-hero { background: #0d1b31; color: #fff; border-color: #24374a; }
+.site-page-hero h1, .site-page-hero p.text-foreground { color: white; }
+.site-page-hero .text-muted-foreground { color: #cad7e1; }
+.site-page-hero > div { padding-top: 5.25rem; padding-bottom: 5.25rem; }
+.site-page-hero .inline-flex.rounded-full { background: #173b43; color: #8aead6; border-color: #32675f; }
+.site-page-hero .bg-primary { background: #51d7bd; }
+.site-shell form { box-shadow: 0 18px 44px rgb(16 46 64 / .08); }
+.site-shell form input, .site-shell form textarea { font-size: 1rem; }
+.site-shell form label { font-size: .9rem; font-weight: 700; }
+.site-shell .rounded-2xl.border { box-shadow: 0 12px 35px rgb(16 46 64 / .055); }
+.site-footer { background: #0d1b31; border-color: #263d52; color: #fff; }
+.site-footer h4, .site-footer .text-foreground { color: #fff; }
+.site-footer .text-muted-foreground { color: #c1d0dc; }
+.site-footer .border-border { border-color: #375066; }
+.site-footer a:hover { color: #58dbc6; }
+@media (max-width: 640px) {
+  .site-page-hero > div { padding-top: 4rem; padding-bottom: 4rem; }
+  .site-home-hero h1 { font-size: 2.6rem; }
+}
+.site-footer a[aria-label="DigiTise360 home"] { background: #fff; border-radius: .7rem; padding: .2rem .7rem; }
