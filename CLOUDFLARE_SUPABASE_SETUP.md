@@ -1,5 +1,10 @@
 # DigiTise360 Marketing Website — Supabase + Cloudflare Pages
 
+> **December 2026:** the website is now the plain pages in `site/`, published by Cloudflare **Workers** (project `marketingwebsite`), not Pages.
+> Build command `npm run build`, deploy command `npx wrangler deploy`, settings in `wrangler.jsonc`.
+> `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY` are set under Settings > Builds > Variables and secrets.
+> The Cloudflare Pages steps below describe the previous site.
+
 This export has been converted away from Base44.
 
 ## What changed
