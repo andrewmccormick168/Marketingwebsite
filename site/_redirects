@@ -1,0 +1,4 @@
+/login https://app.digitise360.com/login 302
+/register https://app.digitise360.com/register 302
+/forgot-password https://app.digitise360.com/forgot-password 302
+/reset-password https://app.digitise360.com/reset-password 302
