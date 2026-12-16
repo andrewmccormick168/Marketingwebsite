@@ -1,5 +1,5 @@
 // Builds the marketing website: copies site/ to dist/ and adds the public
-// Supabase details the enquiry forms need, from the Cloudflare Pages settings.
+// Supabase details the enquiry forms need, from the Cloudflare build settings.
 import { cpSync, rmSync, writeFileSync } from 'node:fs';
 
 const url = (process.env.VITE_SUPABASE_URL || '').trim().replace(/\/$/, '');
@@ -16,7 +16,7 @@ if (isSecret(key)) {
 if (!url || !key) {
   console.error('VITE_SUPABASE_URL or VITE_SUPABASE_PUBLISHABLE_KEY is missing, so the enquiry forms cannot send.');
   // Never replace the working live site with one whose forms are broken.
-  if (process.env.CF_PAGES_BRANCH === 'main') process.exit(1);
+  if ((process.env.WORKERS_CI_BRANCH || process.env.CF_PAGES_BRANCH) === 'main') process.exit(1);
 }
 
 rmSync('dist', { recursive: true, force: true });
